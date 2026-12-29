@@ -11,6 +11,8 @@ updates:
     # more likely to be caught and yanked before it reaches us.
     cooldown:
       default-days: 7
+    # Paused for now: no new version update PRs. Remove this line to resume.
+    open-pull-requests-limit: 0
     groups:
       rust-dependencies:
         patterns: ["*"]
@@ -21,6 +23,8 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    # Paused for now: no new version update PRs. Remove this line to resume.
+    open-pull-requests-limit: 0
     groups:
       ci-actions:
         patterns: ["*"]
